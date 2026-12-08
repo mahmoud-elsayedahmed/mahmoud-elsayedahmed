@@ -48,9 +48,7 @@ I run **Arch (EndeavourOS)** as my daily driver, and came through **Pop!_OS, Ubu
 A deployed school-platform backend: JWT authentication, OTP-based password reset, and AI-generated progress reports sent to parents.
 `Node.js · REST API` <!-- [ADD LINK] repo or live API docs -->
 
-### Kyrosia — team project
-A platform that turns a short description into a generated app: a Flutter dashboard talks to a Node/TypeScript backend, which runs a Gemini-based AI pipeline and returns a structured plan the user can review before generation.
-I worked on the **backend**: the API surface and the pieces around the AI pipeline. It is a shared class project, built with teammates. <!-- [ADD LINK] repo link once it is public (currently private) -->
+<!-- [ADD LINK] repo link once it is public (currently private) -->
 
 ---
 
